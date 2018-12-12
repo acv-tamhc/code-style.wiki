@@ -1,3 +1,4 @@
+```
 # create table tests (orig varchar);
 CREATE TABLE
 
@@ -23,3 +24,4 @@ INSERT 0 4
       |      0
  0    |      0
 (4 rows)
+```
