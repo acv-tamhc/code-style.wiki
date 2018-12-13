@@ -15,3 +15,4 @@ h2 = { b: 250, c: { c1: 200 } }
 h1.deep_merge(h2) { |key, this_val, other_val| this_val + other_val }
 # => { a: 100, b: 450, c: { c1: 300 } }
 ```
+more reference [link](https://github.com/danielsdeleo/deep_merge)
