@@ -7,7 +7,7 @@ Date.current.class
 Date.current.in_time_zone 
 # Fri, 14 Dec 2018 00:00:00 JST +09:00
 ```
-----> Cấu hình mặc định múi giờ cho Rails 
+### Cấu hình mặc định múi giờ cho Rails 
 file: config/application.rb
 ```ruby
 ...
@@ -18,3 +18,8 @@ file: config/application.rb
 ...
 ```
 dùng in_time_zone để sử dụng
+### Set time zone UTC
+```ruby
+# Fri, 14 Dec 2018 00:00:00 UTC
+Date.current.to_time(:utc)
+```
