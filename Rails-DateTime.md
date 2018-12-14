@@ -9,7 +9,7 @@ Date.current.in_time_zone
 ```
 ----> Cấu hình mặc định múi giờ cho Rails 
 file: config/application.rb
-```
+```ruby
 ...
   class Application < Rails::Application
     # set Time zone Janpan +9
