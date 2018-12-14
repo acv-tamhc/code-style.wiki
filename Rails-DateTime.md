@@ -1,5 +1,5 @@
 ### Date in Timezone
-```
+```ruby
 Date.current 
 # Fri, 14 Dec 2018
 Date.current.class 
