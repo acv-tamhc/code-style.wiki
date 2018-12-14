@@ -1,10 +1,10 @@
 ### Date in Timezone
 ```ruby
-Date.current 
+Date.current # Current date in time zone
 # Fri, 14 Dec 2018
 Date.current.class 
 # Date
-Date.current.in_time_zone 
+Date.current.in_time_zone # same with Time.current (Time.zone.now)
 # Fri, 14 Dec 2018 00:00:00 JST +09:00
 ```
 ### Cấu hình mặc định múi giờ cho Rails 
