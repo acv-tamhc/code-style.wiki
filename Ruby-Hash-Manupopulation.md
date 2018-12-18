@@ -18,7 +18,9 @@ h1.deep_merge(h2) { |key, this_val, other_val| this_val + other_val }
 more reference [link](https://github.com/danielsdeleo/deep_merge)
 
 ### Merge two array => hash
+```
 symbols = %i(one two three)
 numbers = 4..6
 numbers.zip(symbols) # => [[4, :one], [5, :two], [6, :three]]
 numbers.zip(symbols).flattern # => [4, :one, 5, :two, 6, :three]
+```
