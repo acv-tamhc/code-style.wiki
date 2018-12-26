@@ -10,6 +10,6 @@ a.map |item| do
   ActiveSupport::NumberHelper.
     number_to_rounded(item, precision: 2, separator: ',', delimiter: '.')
 end
-# ['a', 1,234.56, "abcdf"]
+# ["a", "1,234.56", "abcdf"]
 ```
 [more link](https://api.rubyonrails.org/classes/ActiveSupport/NumberHelper.html)
