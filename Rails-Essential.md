@@ -7,7 +7,8 @@ Hàm number_to_rounded trong thư viện ActiveSupport của Rails sẽ giúp ch
 ```Ruby 
 a = ['a', 123456, "abcdf"]
 a.map |item| do    
-  ActiveSupport::NumberHelper.number_to_rounded(item, precision: 2, separator: ',', delimiter: '.')
+  ActiveSupport::NumberHelper.
+    number_to_rounded(item, precision: 2, separator: ',', delimiter: '.')
 end
 # ['a', 1,234.56, "abcdf"]
 ```
