@@ -5,6 +5,10 @@ a = ['a', 123456, "abcdf"]      # ['a', 1,234.56, "abcdf"]
 ```
 Hàm number_to_rounded trong thư viện ActiveSupport của Rails sẽ giúp chúng ta giải quyết vấn đề này.
 ```Ruby 
-a = ['a', 123456, "abcdf"]      # ['a', 1,234.56, "abcdf"]
+a = ['a', 123456, "abcdf"]
+a.map |item| do    
+  ActiveSupport::NumberHelper.number_to_rounded(item, precision: 2, separator: ',', delimiter: '.')
+end
+# ['a', 1,234.56, "abcdf"]
 ```
 [more link](https://api.rubyonrails.org/classes/ActiveSupport/NumberHelper.html)
