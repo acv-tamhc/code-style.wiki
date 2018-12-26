@@ -13,3 +13,7 @@ end
 # ["a", "1,234.56", "abcdf"]
 ```
 [more link](https://api.rubyonrails.org/classes/ActiveSupport/NumberHelper.html)
+====> Mục đích hàm này như sau:
+1. Để chuyển dạng từ số sang chuỗi
+2. Thao tác với chuỗi không báo lỗi nil hay phát sinh lỗi không mong muốn
+3. Đối với chuỗi vẫn giữ nguyên như chuỗi ban đầu
